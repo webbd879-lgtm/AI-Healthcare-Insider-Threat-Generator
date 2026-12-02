@@ -1,7 +1,7 @@
 # AI Healthcare Insider Threat Generator
 
 ## Project Overview
-
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/webbd879-lgtm/AI-Healthcare-Insider-Threat-Generator/blob/main/Cybersecurity_AI_Scenario_Generator_ipynb_.ipynb)
 This project explores the use of generative artificial intelligence to develop fictional healthcare insider threat scenarios. The project is based on the Rochester challenge, which focuses on generative AI, originality, and constraint satisfaction.
 
 ## Project Objective
