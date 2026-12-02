@@ -29,11 +29,12 @@ Each cybersecurity scenario contains three components:
 
 ## Installation and Execution
 
-1. Open the Cybersecurity_AI_Scenario_Generator_ipynb_.ipynb notebook in this repository.
-2. Click the Open in Colab button.
-3. Select Runtime and then Run all.
-4. Allow the required Python libraries and AI models to download.
-5. Review the completed cybersecurity scenarios, constraint satisfaction scores, and novelty scores.
+1. Click the **Open in Colab** button located in the Project Overview section of this README.
+2. Once the notebook opens in Google Colab, select **Runtime → Run all**.
+3. Allow the required Python libraries and AI models to download.
+4. Review the completed cybersecurity scenarios, constraint satisfaction scores, and novelty scores.
+
+The notebook automatically installs the required Python libraries during the first step. No additional model training is required.
 
 The notebook automatically installs the required Python libraries during the first step. No additional model training is required.
 
